@@ -18,7 +18,7 @@
 
 <br><br>
 
-- 🏫 I'm a `1st year` student at [Department of Computer Science and Engineering](https://www.igdtuw.ac.in/), [Indira Gandhi Delhi Technical University for Women](https://www.igdtuw.ac.in/).
+- 🏫 I'm a `2nd year` student at [Department of Computer Science and Engineering](https://www.igdtuw.ac.in/), [Indira Gandhi Delhi Technical University for Women](https://www.igdtuw.ac.in/).
 - 💻 I love using Software as a solution for every `Problem`.
 - 🤖 I am a competitive programmer at `Codeforces`, `AtCoder`, `CodeChef`, and `LeetCode`.
 - 🎓 Currently learning `Computer Science` and `Software Engineering`.
