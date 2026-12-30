@@ -1,4 +1,4 @@
-<img src="images/portrait.svg" alt="Animated neon portrait of Tanisha assembling, glitching apart and revealing a software network graphic." width="100%">
+<img src="images/portrait.svg" alt="Full-colour animated illustrated portrait of Tanisha with glitch transitions and software-network graphics." width="100%">
 
 <h1 align="center">Hi, I'm Tanisha Sharma 👋</h1>
 
@@ -52,12 +52,6 @@
 </p>
 
 ---
-
-## 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,js,html,css,firebase,arduino,git,github" alt="C++, Python, JavaScript, HTML, CSS, Firebase, Arduino, Git and GitHub" height="48">
-</p>
 
 ---
 
