@@ -1,10 +1,6 @@
- <img src="images/portrait.svg" alt="An animated neon illustrated portrait of Tanisha that assembles, glitches apart, and reveals a software systems network." width="100%">
+<img src="images/portrait.svg" alt="Animated neon portrait of Tanisha assembling, glitching apart and revealing a software network graphic." width="100%">
 
-<h1 align="center">Hi, I'm Tanisha Sharma <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-
-<p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&random=false&width=435&lines=Computer+Science+Student+%40+IGDTUW;Competitive+Programmer;Codeforces+%7C+LeetCode+%7C+AtCoder+%7C+CodeChef;Always+learning+new+things!" alt="Typing SVG" /></a>
-</p>
+<h1 align="center">Hi, I'm Tanisha Sharma 👋</h1>
 
 <br>
 
@@ -57,11 +53,11 @@
 
 ---
 
-## 🛠️ What I work with
+## 🛠️ Tech Stack
 
-**Languages:** C, C++, Python, JavaScript  
-**Web:** HTML, CSS  
-**Tools:** Git, GitHub, Firebase, Arduino
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,python,js,html,css,firebase,arduino,git,github" alt="C++, Python, JavaScript, HTML, CSS, Firebase, Arduino, Git and GitHub" height="48">
+</p>
 
 ---
 
